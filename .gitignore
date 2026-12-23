@@ -1,0 +1,13 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite database (auto-created when running the app)
+students.db
+*.db-journal
+
+# Logs & temporary files
+*.log
+.DS_Store
+Thumbs.db
